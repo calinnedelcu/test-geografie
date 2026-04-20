@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2. Resursele umane</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+  <a href="index.html" class="back-link">← Înapoi la meniu</a>
+
+  <div class="topic-header">
+    <h1>💼 2. Resursele umane</h1>
+    <p class="intro">Populația privită ca <strong>forță de muncă</strong>: cine produce, cine nu produce, în ce sectoare se lucrează și unde migrează oamenii pentru a munci.</p>
+  </div>
+
+  <div class="section">
+    <h2>🧍 Populația activă vs. inactivă</h2>
+    <p>Populația unei țări se împarte după <strong>capacitatea de muncă</strong>:</p>
+
+    <div class="diagram">
+      <svg viewBox="0 0 500 280" width="100%" style="max-width:500px;">
+        <!-- Pie: Activa vs Inactiva -->
+        <circle cx="250" cy="140" r="100" fill="#e5e7eb"/>
+
+        <!-- Activa 45% -->
+        <path d="M 250 140 L 250 40 A 100 100 0 0 1 336 195 Z" fill="#10b981"/>
+        <text x="300" y="110" font-size="14" font-weight="bold" fill="white">Activă</text>
+        <text x="300" y="128" font-size="14" font-weight="bold" fill="white">~45%</text>
+
+        <!-- Tineri sub 15 ani 25% -->
+        <path d="M 250 140 L 336 195 A 100 100 0 0 1 170 201 Z" fill="#3b82f6"/>
+        <text x="250" y="225" text-anchor="middle" font-size="13" font-weight="bold" fill="white">Tineri (0-14)</text>
+        <text x="250" y="243" text-anchor="middle" font-size="13" font-weight="bold" fill="white">~25%</text>
+
+        <!-- Bătrâni peste 65 ani 15% -->
+        <path d="M 250 140 L 170 201 A 100 100 0 0 1 150 140 Z" fill="#f59e0b"/>
+        <text x="175" y="175" font-size="11" font-weight="bold" fill="white">Vârst.</text>
+        <text x="175" y="190" font-size="11" font-weight="bold" fill="white">~15%</text>
+
+        <!-- Someri si alte 15% -->
+        <path d="M 250 140 L 150 140 A 100 100 0 0 1 250 40 Z" fill="#ef4444"/>
+        <text x="195" y="90" font-size="11" font-weight="bold" fill="white">Șomeri</text>
+        <text x="195" y="105" font-size="11" font-weight="bold" fill="white">~15%</text>
+      </svg>
+      <div class="diagram-caption">Structura populației (valori orientative la nivel mondial)</div>
+    </div>
+
+    <div class="two-col">
+      <div class="pro">
+        <h4>✅ Populația activă</h4>
+        <p>Persoanele apte de muncă care <strong>produc bunuri și servicii</strong>.</p>
+        <ul>
+          <li>De regulă, vârsta 15-65 ani</li>
+          <li>Include angajații și cei care caută activ un loc de muncă</li>
+        </ul>
+      </div>
+      <div class="con">
+        <h4>⏸️ Populația inactivă</h4>
+        <p>Cei care <strong>nu lucrează</strong> (dar nu neapărat din cauza vârstei):</p>
+        <ul>
+          <li>Copii sub 15 ani</li>
+          <li>Vârstnici peste 65 ani (pensionari)</li>
+          <li>Elevi, studenți, casnice, bolnavi cronic</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="def">
+      <strong>Rata de activitate</strong> = populația activă / populația totală × 100
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>🏭 Structura pe sectoare economice</h2>
+    <p>Populația activă se împarte în <strong>3 sectoare</strong> după tipul de activitate:</p>
+
+    <div class="diagram">
+      <svg viewBox="0 0 700 220" width="100%" style="max-width:700px;">
+        <!-- Sector I -->
+        <rect x="30" y="40" width="200" height="140" fill="#10b981" rx="10"/>
+        <text x="130" y="70" text-anchor="middle" font-size="28">🌾</text>
+        <text x="130" y="100" text-anchor="middle" font-size="18" font-weight="bold" fill="white">SECTOR I</text>
+        <text x="130" y="122" text-anchor="middle" font-size="13" fill="white">Primar</text>
+        <text x="130" y="145" text-anchor="middle" font-size="11" fill="white">Agricultură · Silvicultură</text>
+        <text x="130" y="160" text-anchor="middle" font-size="11" fill="white">Pescuit · Minerit</text>
+
+        <!-- Sector II -->
+        <rect x="250" y="40" width="200" height="140" fill="#f59e0b" rx="10"/>
+        <text x="350" y="70" text-anchor="middle" font-size="28">🏭</text>
+        <text x="350" y="100" text-anchor="middle" font-size="18" font-weight="bold" fill="white">SECTOR II</text>
+        <text x="350" y="122" text-anchor="middle" font-size="13" fill="white">Secundar</text>
+        <text x="350" y="145" text-anchor="middle" font-size="11" fill="white">Industrie · Construcții</text>
+        <text x="350" y="160" text-anchor="middle" font-size="11" fill="white">Prelucrare</text>
+
+        <!-- Sector III -->
+        <rect x="470" y="40" width="200" height="140" fill="#3b82f6" rx="10"/>
+        <text x="570" y="70" text-anchor="middle" font-size="28">🏦</text>
+        <text x="570" y="100" text-anchor="middle" font-size="18" font-weight="bold" fill="white">SECTOR III</text>
+        <text x="570" y="122" text-anchor="middle" font-size="13" fill="white">Terțiar</text>
+        <text x="570" y="145" text-anchor="middle" font-size="11" fill="white">Comerț · Bănci · Turism</text>
+        <text x="570" y="160" text-anchor="middle" font-size="11" fill="white">Educație · Sănătate · IT</text>
+      </svg>
+      <div class="diagram-caption">Cele 3 sectoare economice</div>
+    </div>
+
+    <h3>📊 Structura arată nivelul de dezvoltare al unei țări</h3>
+    <table>
+      <tr>
+        <th>Tip țară</th>
+        <th>Sector I</th>
+        <th>Sector II</th>
+        <th>Sector III</th>
+        <th>Exemple</th>
+      </tr>
+      <tr>
+        <td><strong>Slab dezvoltată</strong></td>
+        <td style="background:#d1fae5;">60-80%</td>
+        <td style="background:#fef3c7;">10-20%</td>
+        <td style="background:#dbeafe;">10-20%</td>
+        <td>Etiopia, Mali, Bangladesh</td>
+      </tr>
+      <tr>
+        <td><strong>În dezvoltare</strong></td>
+        <td style="background:#d1fae5;">30-50%</td>
+        <td style="background:#fef3c7;">20-30%</td>
+        <td style="background:#dbeafe;">30-40%</td>
+        <td>India, Brazilia, China</td>
+      </tr>
+      <tr>
+        <td><strong>Dezvoltată</strong></td>
+        <td style="background:#d1fae5;">2-5%</td>
+        <td style="background:#fef3c7;">20-30%</td>
+        <td style="background:#dbeafe;">65-80%</td>
+        <td>SUA, Germania, Japonia</td>
+      </tr>
+    </table>
+
+    <div class="tip">
+      💡 <strong>Regulă cheie:</strong> cu cât o țară e mai dezvoltată, cu atât ponderea sectorului <strong>terțiar</strong> e mai mare, iar a celui primar <strong>mai mică</strong>.
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>📉 Șomajul</h2>
+    <div class="def">
+      <strong>Șomajul</strong> = fenomenul în care persoane apte de muncă nu găsesc loc de muncă.
+    </div>
+
+    <div class="formula">
+      <strong>Rata șomajului = șomeri / populația activă × 100 (%)</strong>
+    </div>
+
+    <h3>Cauze</h3>
+    <ul class="icon-list">
+      <li>Crize economice</li>
+      <li>Automatizare și robotizare (înlocuirea muncii)</li>
+      <li>Restructurarea industriei</li>
+      <li>Lipsa calificării</li>
+      <li>Migrația locurilor de muncă spre țări cu manoperă ieftină</li>
+    </ul>
+
+    <h3>Tipuri de șomaj</h3>
+    <ul>
+      <li><strong>Ciclic</strong> — apare în perioade de criză economică</li>
+      <li><strong>Structural</strong> — meseria dispare (ex: mineri, textiliști)</li>
+      <li><strong>Sezonier</strong> — agricultură, construcții, turism</li>
+      <li><strong>Fricțional</strong> — tranziție între locuri de muncă</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🌍 Marile migrații de muncă</h2>
+    <p>Oamenii se deplasează din zone <strong>sărace</strong> spre zone <strong>bogate</strong> în căutarea unui loc de muncă.</p>
+
+    <div class="diagram">
+      <svg viewBox="0 0 700 340" width="100%" style="max-width:700px;">
+        <!-- Background continents schematic -->
+        <rect x="0" y="0" width="700" height="340" fill="#e0f2fe"/>
+
+        <!-- America de N -->
+        <path d="M 50 60 Q 120 40 180 80 L 190 150 Q 150 180 100 170 Q 60 150 50 100 Z" fill="#bbf7d0" stroke="#059669" stroke-width="2"/>
+        <text x="120" y="110" text-anchor="middle" font-size="12" font-weight="bold" fill="#065f46">America de N</text>
+
+        <!-- America Latina -->
+        <path d="M 130 180 Q 170 200 160 250 Q 140 300 120 290 Q 100 260 110 210 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+        <text x="130" y="240" text-anchor="middle" font-size="10" fill="#9a3412">Am. Latină</text>
+
+        <!-- Europa -->
+        <path d="M 320 60 Q 380 40 420 70 Q 430 120 400 150 Q 350 160 320 130 Z" fill="#bbf7d0" stroke="#059669" stroke-width="2"/>
+        <text x="375" y="110" text-anchor="middle" font-size="12" font-weight="bold" fill="#065f46">Europa V</text>
+
+        <!-- Africa de N -->
+        <path d="M 310 170 Q 390 170 420 210 Q 400 260 360 270 Q 320 250 305 210 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+        <text x="360" y="225" text-anchor="middle" font-size="11" fill="#9a3412">N Africa</text>
+
+        <!-- Golful Persic -->
+        <ellipse cx="480" cy="160" rx="40" ry="25" fill="#bbf7d0" stroke="#059669" stroke-width="2"/>
+        <text x="480" y="164" text-anchor="middle" font-size="10" font-weight="bold" fill="#065f46">Golful Persic</text>
+
+        <!-- Asia de S-SE -->
+        <path d="M 530 190 Q 610 180 650 220 Q 640 280 580 290 Q 520 270 515 230 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+        <text x="585" y="240" text-anchor="middle" font-size="11" fill="#9a3412">S/SE Asia</text>
+
+        <!-- Arrow Mexic -> SUA -->
+        <path d="M 135 185 Q 110 150 120 120" stroke="#dc2626" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+        <!-- Arrow N Africa -> Europa -->
+        <path d="M 345 175 Q 355 165 365 155" stroke="#dc2626" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+        <!-- Arrow Asia -> Golf -->
+        <path d="M 535 210 Q 510 185 495 175" stroke="#dc2626" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+        <!-- Legend -->
+        <rect x="50" y="285" width="20" height="12" fill="#bbf7d0" stroke="#059669"/>
+        <text x="78" y="296" font-size="11" fill="#065f46">Țări primire (BM+)</text>
+
+        <rect x="220" y="285" width="20" height="12" fill="#fed7aa" stroke="#ea580c"/>
+        <text x="248" y="296" font-size="11" fill="#9a3412">Țări origine (BM−)</text>
+
+        <line x1="400" y1="291" x2="430" y2="291" stroke="#dc2626" stroke-width="3" marker-end="url(#arr)"/>
+        <text x="440" y="296" font-size="11" fill="#dc2626">Flux migrator</text>
+
+        <defs>
+          <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+            <polygon points="0 0, 10 3, 0 6" fill="#dc2626"/>
+          </marker>
+        </defs>
+      </svg>
+      <div class="diagram-caption">Fluxurile majore de migrație pentru muncă</div>
+    </div>
+
+    <h3>🔝 Cele 3 fluxuri principale</h3>
+    <ol>
+      <li><strong>Mexic/America Centrală → SUA</strong> (cel mai mare flux)</li>
+      <li><strong>Africa de Nord (Maroc, Algeria, Tunisia) + Turcia → Europa de Vest</strong> (Franța, Germania)</li>
+      <li><strong>Asia de S (India, Pakistan, Filipine) → Golful Persic</strong> (Emirate, Arabia Saudită, Qatar)</li>
+    </ol>
+
+    <h3>Alte direcții</h3>
+    <ul>
+      <li>Europa de Est → Europa de Vest (incluzând <strong>România</strong> → Italia, Spania, Germania, UK)</li>
+      <li>China → SE Asiei (Singapore, Malaezia)</li>
+      <li>Africa sub-sahariană → Africa de Sud</li>
+    </ul>
+
+    <div class="two-col">
+      <div class="pro">
+        <h4>✅ Avantaje pt. țara de destinație</h4>
+        <ul>
+          <li>Forță de muncă ieftină</li>
+          <li>Acoperă locuri de muncă nedorite</li>
+          <li>Întinerește populația</li>
+          <li>Crește consumul</li>
+        </ul>
+      </div>
+      <div class="con">
+        <h4>❌ Dezavantaje pt. țara de origine</h4>
+        <ul>
+          <li>Pierde forță de muncă tânără și calificată (<strong>brain drain</strong>)</li>
+          <li>Scade natalitatea</li>
+          <li>Populația îmbătrânește</li>
+          <li>Familii separate</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="quiz">
+    <h2>✏️ Verifică-ți cunoștințele</h2>
+
+    <div class="question">
+      <p>1. Care sunt cele 3 sectoare economice? Dă 2 exemple pentru fiecare.</p>
+      <button onclick="this.parentElement.classList.toggle('show-answer')">Arată răspunsul</button>
+      <div class="answer">
+        <strong>Primar:</strong> agricultură, silvicultură, pescuit, minerit.<br>
+        <strong>Secundar:</strong> industrie, construcții, prelucrare.<br>
+        <strong>Terțiar:</strong> comerț, turism, bănci, educație, sănătate, IT.
+      </div>
+    </div>
+
+    <div class="question">
+      <p>2. Într-o țară dezvoltată, ce sector ocupă cea mai mare parte a populației active?</p>
+      <button onclick="this.parentElement.classList.toggle('show-answer')">Arată răspunsul</button>
+      <div class="answer">Sectorul terțiar (servicii) — 65-80% din populația activă în țările dezvoltate.</div>
+    </div>
+
+    <div class="question">
+      <p>3. Numește cele 3 mari fluxuri de migrație de muncă.</p>
+      <button onclick="this.parentElement.classList.toggle('show-answer')">Arată răspunsul</button>
+      <div class="answer">
+        (1) Mexic → SUA; (2) Africa de N + Turcia → Europa de Vest; (3) Asia de S (India, Pakistan, Filipine) → Golful Persic.
+      </div>
+    </div>
+
+    <div class="question">
+      <p>4. Ce este șomajul structural? Dă un exemplu.</p>
+      <button onclick="this.parentElement.classList.toggle('show-answer')">Arată răspunsul</button>
+      <div class="answer">Șomajul structural apare când anumite meserii dispar din cauza schimbărilor economice. Exemplu: minerii din Valea Jiului după închiderea minelor.</div>
+    </div>
+
+    <div class="question">
+      <p>5. Care este principalul dezavantaj pentru țara de origine a migranților de muncă?</p>
+      <button onclick="this.parentElement.classList.toggle('show-answer')">Arată răspunsul</button>
+      <div class="answer">„Brain drain" — pierderea forței de muncă tinere și calificate, îmbătrânirea populației, scăderea natalității, separarea familiilor.</div>
+    </div>
+
+  </div>
+
+  <footer>
+    <a href="1-geodemografie.html">← Înapoi: Geodemografie</a> · <a href="index.html">Meniu</a> · <a href="3-asezari.html">Mai departe: Așezări →</a>
+  </footer>
+
+</div>
+</body>
+</html>
